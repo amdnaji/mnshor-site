@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mnshor — مَنشُور | 100% Local &amp; In-Memory PDF &amp; Document Suite</title>
+    <meta
+      name="description"
+      content="Complete sovereignty over your documents — a 100% local, in-memory PDF, Word, Excel, PowerPoint, Markdown, and image processing suite. Zero cloud uploads, zero temp disk writes, completely offline."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mnshor — مَنشُور | 100% Local & In-Memory PDF Suite" />
+    <meta
+      property="og:description"
+      content="Powerful PDF & document tools running 100% in RAM on your machine. Zero cloud uploads, zero disk writes, open-source MIT."
+    />
+    <meta property="og:image" content="./og-cover.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mnshor — مَنشُور | 100% Local & In-Memory PDF Suite" />
+    <meta
+      name="twitter:description"
+      content="Process PDF, Word, Excel, PowerPoint, Markdown & Images 100% locally in RAM. Free & Open-Source."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('mnshor-theme');
+          var theme = savedTheme === 'dark' ? 'dark' : 'light';
+          if (theme === 'dark') document.documentElement.classList.add('dark');
+
+          var savedLang = localStorage.getItem('mnshor-lang');
+          var lang = savedLang;
+          if (!lang) {
+            var sysLangs = navigator.languages && navigator.languages.length
+              ? navigator.languages
+              : [navigator.language || 'en'];
+            var primary = (sysLangs[0] || 'en').toLowerCase();
+            lang = primary.startsWith('ar') ? 'ar' : 'en';
+          }
+          document.documentElement.lang = lang;
+          document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased selection:bg-blue-600 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
