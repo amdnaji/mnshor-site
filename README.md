@@ -1,8 +1,8 @@
-# Mnshor Site — موقع مَنشُور
+# Mnshor Site
 
-Official landing page and showcase website for **[Mnshor (مَنشُور)](https://github.com/amdnaji/mnshor)** — a 100% local, in-memory PDF & document processing suite.
+Official landing page and showcase website for **[Mnshor](https://github.com/amdnaji/mnshor)** — a 100% local, in-memory PDF & document processing suite.
 
-الموقع التعريفي الرسمي لمشروع **[مَنشُور (Mnshor)](https://github.com/amdnaji/mnshor)** — أداة محلية بالكامل لمعالجة ملفات PDF والمستندات داخل الذاكرة دون رفع سحابي.
+**Live Site:** [https://amdnaji.github.io/mnshor-site/](https://amdnaji.github.io/mnshor-site/)
 
 ## Tech Stack
 
